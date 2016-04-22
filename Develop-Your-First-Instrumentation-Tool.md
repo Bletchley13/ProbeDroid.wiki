@@ -44,3 +44,29 @@ And click on the "plus" button to add a file dependency.
 <img src="http://imgur.com/k3qD0b8.png" width="500">    
 After adding ProbeDroid.jar    
 <img src="http://imgur.com/JvWhwQo.png" width="500">    
+
+## Develop Our Tool
+Now we can create the new java class and write some code.  
+
+    import android.util.Log;
+    
+    import org.probedroid.Instrument;
+    
+    public class pdtest extends Instrument {
+        public static final String NAME_MODULE = "ProbeDroidTest";
+      
+        @Override
+        public void onApplicationStart() {
+            Log.d(NAME_MODULE, "Application is start!!");
+        }
+    
+        @Override
+        public void onApplicationStop() {
+            Log.d(NAME_MODULE, "Application is stop!!");
+        }
+    }
+
+
+In this instrumentation tool, we print out some message to logcat while app start and stop.
+Then click "Build -> Build APK", the instrumentation is generated.
+ 
