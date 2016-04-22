@@ -68,5 +68,5 @@ Now we can create the new java class and write some code.
 
 
 In this instrumentation tool, we print out some message to logcat while app start and stop.
-Then click "Build -> Build APK", the instrumentation is generated.
+Then click "Build -> Build APK", the instrumentation tool is generated.
  
