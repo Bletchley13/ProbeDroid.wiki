@@ -1,4 +1,4 @@
-This wiki page demonstrates how to develop the simplest instrumentation tools.
+This wiki page demonstrates how to develop the simplest instrumentation tool.
 
 # Environment
 This demo is tested in the following environment:
