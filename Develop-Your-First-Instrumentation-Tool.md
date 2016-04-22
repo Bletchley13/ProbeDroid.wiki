@@ -19,7 +19,7 @@ The component you should build
 * libProbeDroid.so
 * launcher
 
-# Step to Step Tutorial
+# Step to Step Develop Instrument Tool
 ## New an android project
 Open Android Studio and choose "File -> New ->　New Project"   
 <img src="http://i.imgur.com/JUn25LF.png" width="500">
@@ -70,3 +70,11 @@ Now we can create the new java class and write some code.
 In this instrumentation tool, we print out some message to logcat while app start and stop.
 Then click "Build -> Build APK", the instrumentation tool is generated.
  
+# Deploy your tool in Android Virtual Device
+Now you can put the APK into AVD.    
+`adb push ~/<Project Home>/app/build/outputs/apk/app-debug.apk <probdroid directory in AVD>`     
+Note that project home is "~/AndroidStudioProjects/Myprobe" in my case.  
+  
+Go to probdroid directory in AVD, and then start the laucher
+    
+
