@@ -7,9 +7,9 @@ This demo is tested in the following environment:
 * Android SDK
 * Android Studio 2.0
 * Android Virtual Device 
-** Platform 5.0.1
-** API Level 21
-** Google APIs Intel Atom(x86)
+  * Platform 5.0.1
+  * API Level 21
+  * Google APIs Intel Atom(x86)
 
 # Prerequisite
 There are several things you should do first before develop your instrumentation tools
