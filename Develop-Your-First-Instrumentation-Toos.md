@@ -35,9 +35,12 @@ Use "Add No Activity" and finish project creation
 ## Add ProbeDroid.jar into Library
 Next step, we should add the ProbeDroid.jar into library, so that the ProbeDroid's APIs can be used.
 To make android studio find ProbeDroid.jar, we should put the ProbeDroid.jar into project directory.  
-(In my case, <home>/AndroidStudioProjects/Myprobe/app/libs)
-`cp <ProbeDroid Home>/engine/ProbeDroid.jar <Project Home>/app/libs` 
+(In my case, \<home\>/AndroidStudioProjects/Myprobe/app/libs)  
+  
+`cp <ProbeDroid Home>/engine/ProbeDroid.jar <Project Home>/app/libs`   
  
-Follow the tab "Build -> Edit Libraries and Dependencies"
-And click on the "plus" button to add a file dependency.
-<img src="http://imgur.com/k3qD0b8.png" width="500">
+Follow the tab "Build -> Edit Libraries and Dependencies"  
+And click on the "plus" button to add a file dependency.      
+<img src="http://imgur.com/k3qD0b8.png" width="500">    
+After adding ProbeDroid.jar    
+<img src="http://imgur.com/JvWhwQo.png" width="500">    
